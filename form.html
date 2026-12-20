@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="" method="POST">
+        <label for="stu_name">Name:</label>
+        <input type="text" name="name" id="stu_name">
+        <br><br>
+        <label for="stu_email">Email:</label>
+        <input type="email" name="email" id="stu_email">
+        <br><br>
+        <label for="stu_age">Age:</label>
+        <input type="number" name="age" id="stu_age">
+        <br><br> 
+        <label for="pw">Password:</label>
+        <input type="password" name="pw" id="pw">
+        <br><br> 
+        <label for="date">Date of Birth:</label>
+        <input type="date" name="date" id="date">
+        <br><br> 
+        <label for="stu_passport">Passport Photo:</label>
+        <input type="file" accept=".png,.jpg" name="stu_passport" id="stu_passport">
+        <br><br> 
+        <label for="year">Year:</label>
+        <select name="year" id="year">
+            <option value="">Choose year</option>
+            <option value="first">First Year</option>
+            <option value="second">Second Year</option>
+            <option value="third">Third Year</option>
+        </select>
+        <br><br> 
+        <label for="">Gender:</label>
+        <input type="radio" name="gender" id="male"><label for="male">Male</label>
+        <input type="radio" name="gender" id="female"><label for="female">Female</label>
+        <br><br> 
+        <label for="hobby">Hobby:</label>
+        <input type="checkbox" name="hobby" id="hobby" value="Hiking"><label for="hiking">Hiking</label>
+        <input type="checkbox" name="hobby" id="hobby" value="Reading"><label for="reading">Reading</label>
+        <br><br> 
+        <label for="stu_address">Address:</label>
+        <textarea name="stu_address" id="stu_address" rows="5" cols="30"></textarea>
+        <br><br>
+        <input type="time" name="" id="">
+        <br><br>
+        <input type="week">
+        <br><br>
+        <input type="color" name="" id="">
+        <br><br>
+        <input type="range" min="0" max="10">
+        <br><br>
+        <button type="submit">Save</button>
+    </form>
+</body>
+</html>
